@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes Keeper Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Notes Keeper Pro</h2>
+
+            <nav>
+    <button id="all-notes-btn">All Notes</button>
+    <button id="pinned-btn">Pinned</button>
+    <button id="archived-btn">Archived</button>
+    <button id="trash-btn">Trash</button>
+
+    <a href="documentation.pdf"
+       target="_blank"
+       class="documentation-link">
+        📄 Documentation
+    </a>
+</nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Top Bar -->
+            <header class="top-bar">
+                <h1 id="page-title">My Notes</h1>
+
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Search your notes..."
+                >
+
+                <button id="add-note-btn">+ Add Note</button>
+            </header>
+
+            <!-- Tag Filters -->
+            <section class="tag-filter-section">
+                <h3>Filter by Tags</h3>
+                <div id="tag-filters"></div>
+            </section>
+
+            <!-- Note Editor -->
+            <section class="note-editor" id="note-editor">
+
+                <input
+                    type="text"
+                    id="note-title"
+                    placeholder="Enter note title..."
+                >
+
+                <textarea
+                    id="note-content"
+                    placeholder="Write your note here..."
+                ></textarea>
+
+                <!-- Tag Creation -->
+                <div class="tag-input-section">
+                    <input
+                        type="text"
+                        id="tag-input"
+                        placeholder="Enter a tag..."
+                    >
+
+                    <button id="add-tag-btn">Add Tag</button>
+                </div>
+
+                <div id="tag-list"></div>
+
+                <button id="save-note-btn">Save Note</button>
+
+                <!-- Autosave Status -->
+                <p id="save-status">All changes saved</p>
+
+            </section>
+
+            <!-- Notes Display -->
+            <section
+                class="notes-container"
+                id="notes-container"
+            >
+                <p class="empty-message">
+                    No notes yet. Click + Add Note to create one!
+                </p>
+            </section>
+
+            <!-- Empty Trash -->
+            <button id="empty-trash-btn" style="display: none;">
+                Empty Trash
+            </button>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="storage.js"></script>
+    <script src="ui.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
